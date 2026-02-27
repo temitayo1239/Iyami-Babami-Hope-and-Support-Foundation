@@ -69,10 +69,10 @@ export default function Footer() {
               <a href="#" className="bg-gray-800 p-2 rounded-full hover:bg-green-600 transition-colors">
                 <Facebook className="h-5 w-5" />
               </a>
-              <a href="#" className="bg-gray-800 p-2 rounded-full hover:bg-green-600 transition-colors">
+              <a href="https://www.instagram.com/iyamibabamihope/" className="bg-gray-800 p-2 rounded-full hover:bg-green-600 transition-colors">
                 <Instagram className="h-5 w-5" />
               </a>
-              <a href="#" className="bg-gray-800 p-2 rounded-full hover:bg-green-600 transition-colors">
+              <a href="https://www.tiktok.com/@iyamibabamifoundation" className="bg-gray-800 p-2 rounded-full hover:bg-green-600 transition-colors">
                 <SiTiktok className="h-5 w-5" />
               </a>
             </div>

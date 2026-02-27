@@ -61,10 +61,10 @@ export default function Contact() {
                 <a href="#" className="bg-green-600 p-3 rounded-full text-white hover:bg-green-700 transition-colors">
                   <Facebook className="h-5 w-5" />
                 </a>
-                <a href="@iyamibabamihopeandsupportfoundation" className="bg-green-600 p-3 rounded-full text-white hover:bg-green-700 transition-colors">
+                <a href="https://www.instagram.com/iyamibabamihope/" className="bg-green-600 p-3 rounded-full text-white hover:bg-green-700 transition-colors">
                   <Instagram className="h-5 w-5" />
                 </a>
-                <a href="#" className="bg-green-600 p-3 rounded-full text-white hover:bg-green-700 transition-colors">
+                <a href="https://www.tiktok.com/@iyamibabamifoundation" className="bg-green-600 p-3 rounded-full text-white hover:bg-green-700 transition-colors">
                   <SiTiktok className="h-5 w-5" />
                 </a>
               </div>
