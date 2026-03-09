@@ -66,7 +66,7 @@ export default function Footer() {
           <div>
             <h4 className="font-semibold mb-4">Connect With Us</h4>
             <div className="flex space-x-3 mb-4">
-              <a href="#" className="bg-gray-800 p-2 rounded-full hover:bg-green-600 transition-colors">
+              <a href="https://www.facebook.com/share/177E6jFrAu/?mibextid=wwXIfr" className="bg-gray-800 p-2 rounded-full hover:bg-green-600 transition-colors">
                 <Facebook className="h-5 w-5" />
               </a>
               <a href="https://www.instagram.com/iyamibabamihope/" className="bg-gray-800 p-2 rounded-full hover:bg-green-600 transition-colors">

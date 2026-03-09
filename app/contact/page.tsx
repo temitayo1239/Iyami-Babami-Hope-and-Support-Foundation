@@ -58,7 +58,7 @@ export default function Contact() {
             <div className="bg-white p-6 rounded-lg shadow-md">
               <h3 className="font-semibold text-gray-900 mb-4">Follow Us</h3>
               <div className="flex space-x-4">
-                <a href="#" className="bg-green-600 p-3 rounded-full text-white hover:bg-green-700 transition-colors">
+                <a href="https://www.facebook.com/share/177E6jFrAu/?mibextid=wwXIfr" className="bg-green-600 p-3 rounded-full text-white hover:bg-green-700 transition-colors">
                   <Facebook className="h-5 w-5" />
                 </a>
                 <a href="https://www.instagram.com/iyamibabamihope/" className="bg-green-600 p-3 rounded-full text-white hover:bg-green-700 transition-colors">
